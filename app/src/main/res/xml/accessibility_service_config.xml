@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  typeWindowsChanged + canRetrieveWindowContent + flagRetrieveInteractiveWindows let the
+  service see the system navigation bar window, so the lock button (like QuickSwitch's
+  handle) only shows while the nav bar - and its back button - is on screen, i.e. once
+  the PIN pad is up on the lock screen.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRequestFilterKeyEvents|flagRetrieveInteractiveWindows"
+    android:canRequestFilterKeyEvents="true"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/service_description"
+    android:notificationTimeout="0" />
